@@ -3,7 +3,7 @@ title: "Kiro as an IDE for Quality Software: A Mid-Build Review"
 description: "A first-hand look at spec-driven development, property tests, mutation checks and credit costs in Kiro, from building a Kiroween 2026 entry. Written on 24 November, not as a final verdict."
 publishDate: "2026-12-04"
 tags: ["kiro", "kiroween", "testing", "ai-tools", "building"]
-draft: true
+draft: false
 pinned: false
 ---
 
