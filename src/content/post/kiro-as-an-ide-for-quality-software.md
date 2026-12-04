@@ -104,4 +104,4 @@ The biggest gap is one no test could close. On my real camera, the hold on a tar
 Ask your agent to say "not verified" in its own reports. Mine does, and it saved me from believing the camera path worked.
 :::
 
-So far, Kiro has been good at keeping a large spec and a large test suite consistent, and weaker at the fiddly parts of a Windows machine. Today, 4 December, is the submission deadline (14:00 Pacific). I'll write the final verdict after it, when I know whether the whole thing ships.
+So far, Kiro has been good at keeping a large spec and a large test suite consistent, and weaker at the fiddly parts of a Windows machine.
