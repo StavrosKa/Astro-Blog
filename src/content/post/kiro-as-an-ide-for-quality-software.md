@@ -103,5 +103,3 @@ The biggest gap is one no test could close. On my real camera, the hold on a tar
 :::tip
 Ask your agent to say "not verified" in its own reports. Mine does, and it saved me from believing the camera path worked.
 :::
-
-So far, Kiro has been good at keeping a large spec and a large test suite consistent, and weaker at the fiddly parts of a Windows machine.
