@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+<svg width="100%" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
   <title id="t">Reported credits per commit by model setting</title>
   <desc id="d">Bar chart of reported Kiro credits per commit: Sonnet 5.5 at High effort about 78, Sonnet 5.5 at Medium about 28, Haiku 5.5 at Medium about 4.</desc>
   <rect width="720" height="300" rx="10" fill="#f5f2ea"/>
