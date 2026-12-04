@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-labelledby="t d">
+  <title id="t">Head parallax across layers</title>
+  <desc id="d">The head moves right, so each layer shifts left by an amount proportional to its parallax factor. The interaction layer has a small factor and can be held fixed by the view lock.</desc>
+  <rect width="720" height="340" rx="10" fill="#f5f2ea"/>
+  <g font-family="system-ui, Segoe UI, sans-serif" font-size="14" fill="#1f1f1f">
+    <text x="24" y="32" font-size="16" font-weight="600">Head moves right, layers shift left (shift = head × factor × limit)</text>
+    <line x1="328" y1="52" x2="328" y2="296" stroke="#6b6b6b" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="328" y="318" text-anchor="middle" fill="#444" font-size="12">rest position</text>
+    <rect x="296" y="60" width="64" height="30" rx="4" fill="#9db4c8" stroke="#35506a"/>
+    <text x="24" y="80">far layer</text><text x="150" y="80" fill="#444">factor small</text>
+    <text x="470" y="80" fill="#444">shifts a little</text>
+    <rect x="288" y="120" width="64" height="30" rx="4" fill="#8fbf9f" stroke="#2f5d3f"/>
+    <text x="24" y="140">middle layers</text><text x="150" y="140" fill="#444">factor larger</text>
+    <text x="470" y="140" fill="#444">shifts more</text>
+    <rect x="296" y="180" width="64" height="30" rx="4" fill="#e9c46a" stroke="#7a5a00"/>
+    <text x="24" y="200">interaction layer</text><text x="150" y="200" fill="#444">factor 0.2</text>
+    <text x="470" y="200" fill="#444">held by the view lock</text>
+    <rect x="260" y="240" width="64" height="30" rx="4" fill="#d9958a" stroke="#7a2e22"/>
+    <text x="24" y="260">near layer</text><text x="150" y="260" fill="#444">factor largest</text>
+    <text x="470" y="260" fill="#444">shifts most</text>
+    <g stroke="#1f1f1f" stroke-width="1.5" fill="none">
+      <path d="M292 75 h-8"/><path d="M284 135 h-16"/><path d="M292 195 h-8"/><path d="M254 255 h-10"/>
+    </g>
+  </g>
+</svg>
