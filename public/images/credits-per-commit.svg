@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" role="img" aria-labelledby="t d">
+  <title id="t">Reported credits per commit by model setting</title>
+  <desc id="d">Bar chart of reported Kiro credits per commit: Sonnet 5.5 at High effort about 78, Sonnet 5.5 at Medium about 28, Haiku 5.5 at Medium about 4.</desc>
+  <rect width="720" height="300" rx="10" fill="#f5f2ea"/>
+  <g font-family="system-ui, Segoe UI, sans-serif" font-size="13" fill="#1f1f1f">
+    <text x="24" y="30" font-size="16" font-weight="600">Reported credits per commit (session figures)</text>
+    <g transform="translate(200,56)">
+      <rect x="0" y="0" width="468" height="40" rx="4" fill="#d9958a" stroke="#7a2e22"/>
+      <text x="476" y="25">78</text>
+      <rect x="0" y="70" width="168" height="40" rx="4" fill="#e9c46a" stroke="#7a5a00"/>
+      <text x="176" y="95">28</text>
+      <rect x="0" y="140" width="24" height="40" rx="4" fill="#8fbf9f" stroke="#2f5d3f"/>
+      <text x="32" y="165">4</text>
+    </g>
+    <text x="190" y="82" text-anchor="end">Sonnet 5.5, High</text>
+    <text x="190" y="152" text-anchor="end">Sonnet 5.5, Medium</text>
+    <text x="190" y="222" text-anchor="end">Haiku 5.5, Medium</text>
+    <text x="24" y="262" font-size="12" fill="#444">Sonnet High: 544 credits, 7 commits (tasks 11–13). Sonnet Medium: 56.86 credits, 2 commits (world-view 1–2).</text>
+    <text x="24" y="280" font-size="12" fill="#444">Haiku Medium: 19.55 credits, 5 commits (16.3–16.6). Different tasks: a rough guide only.</text>
+  </g>
+</svg>
