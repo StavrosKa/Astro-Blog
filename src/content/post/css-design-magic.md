@@ -4,7 +4,7 @@ description: Create a lightweight coffee cup icon using only HTML and CSS. No SV
 publishDate: "2026-07-30T10:00:00Z"
 tags: [css, frontend, ui, webdev, icons, design]
 draft: false
-pinned: true
+pinned: false
 ---
 
 > *"CSS is not drawing an image. It is describing geometry."*

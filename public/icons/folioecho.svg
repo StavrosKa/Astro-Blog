@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="FolioEcho">
+  <title>FolioEcho on GitHub</title>
+    <defs>
+      <linearGradient id="fe-bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#21443a"/>
+        <stop offset="1" stop-color="#121f1a"/>
+      </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="14" fill="url(#fe-bg)"/>
+    <!-- the ring from the "cultural thread" view -->
+    <circle cx="29" cy="32" r="19" fill="none" stroke="#e8d9a0" stroke-width="1.6"/>
+    <!-- open book -->
+    <g fill="none" stroke="#f1e6c4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M29 26.5 C25 24 20 24 17.5 25 V38.5 C20 37.5 25 37.5 29 40 C33 37.5 38 37.5 40.5 38.5 V25 C38 24 33 24 29 26.5 Z"/>
+      <path d="M29 26.5 V40"/>
+    </g>
+    <g fill="none" stroke="#e8d9a0" stroke-width="1.2" stroke-linecap="round" opacity=".8">
+      <path d="M21 29.2 q3 -.8 5 .4"/>
+      <path d="M21 32.7 q3 -.8 5 .4"/>
+      <path d="M32 29.4 q2 -1.2 5 -.4"/>
+      <path d="M32 32.9 q2 -1.2 5 -.4"/>
+    </g>
+    <!-- thread leading out to a node -->
+    <path d="M48 32 H54" stroke="#e8d9a0" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="57" cy="32" rx="3.2" ry="2.6" fill="#e8d9a0"/>
+  
+</svg>

@@ -1,0 +1,134 @@
+---
+/** Speech-bubble table under "Find me on": three projects and one "to be announced". */
+const projects: { href: string; icon: string; name: string }[] = [
+	{
+		href: "https://github.com/StavrosKa/folioecho",
+		icon: "/icons/folioecho.svg",
+		name: "FolioEcho",
+	},
+	{
+		href: "https://github.com/StavrosKa/marrow-garden-of-echoes",
+		icon: "/icons/marrow-garden-of-echoes.svg",
+		name: "Marrow: Garden of Echoes",
+	},
+	{
+		href: "https://github.com/StavrosKa/pose-pointer-kit",
+		icon: "/icons/pose-pointer-kit.svg",
+		name: "Pose Pointer Kit",
+	},
+];
+---
+
+<ul class="project-table mt-16 grid grid-cols-2 sm:grid-cols-4" role="list">
+	{
+		projects.map(({ href, icon, name }) => (
+			<li class="project-cell">
+				<a
+					aria-label={`${name} on GitHub (opens in a new tab)`}
+					class="project-icon flex flex-col items-center gap-2 text-center"
+					href={href}
+					rel="noopener noreferrer"
+					target="_blank"
+				>
+					<img alt="" aria-hidden="true" height="56" src={icon} width="56" />
+					<span class="project-name text-xs">{name}</span>
+				</a>
+			</li>
+		))
+	}
+	<li class="project-cell">
+		<div class="flex flex-col items-center gap-2 text-center">
+			<div aria-hidden="true" class="project-placeholder"></div>
+			<span class="project-name text-xs">To be announced</span>
+		</div>
+	</li>
+</ul>
+
+<style>
+	.project-table {
+		position: relative;
+		border: 2px solid var(--color-global-text);
+		border-radius: 1.75rem;
+	}
+
+	.project-table::before,
+	.project-table::after {
+		content: "";
+		position: absolute;
+		left: 5rem;
+		border-style: solid;
+		border-color: transparent;
+	}
+
+	.project-table::before {
+		top: -14px;
+		border-width: 0 12px 14px;
+		border-bottom-color: var(--color-global-text);
+	}
+
+	.project-table::after {
+		top: -10px;
+		left: calc(5rem + 3px);
+		border-width: 0 9px 11px;
+		border-bottom-color: var(--color-global-bg);
+	}
+
+	.project-cell {
+		display: flex;
+		justify-content: center;
+		padding: 1.25rem 0.5rem;
+	}
+
+	.project-cell:nth-child(even) {
+		border-inline-start: 2px dashed var(--color-muted);
+	}
+
+	.project-cell:nth-child(n + 3) {
+		border-top: 2px dashed var(--color-muted);
+	}
+
+	@media (min-width: 640px) {
+		.project-cell:nth-child(n + 3) {
+			border-top: 0;
+		}
+
+		.project-cell:not(:first-child) {
+			border-inline-start: 2px dashed var(--color-muted);
+		}
+	}
+
+	.project-placeholder {
+		width: 56px;
+		height: 56px;
+	}
+
+	.project-icon {
+		transition: transform 0.15s steps(2, end);
+	}
+
+	.project-name {
+		color: var(--color-muted);
+		text-decoration: none;
+	}
+
+	.project-icon:hover .project-name,
+	.project-icon:focus-visible .project-name {
+		color: var(--color-global-text);
+	}
+
+	.project-icon:hover,
+	.project-icon:focus-visible {
+		transform: translateY(-2px);
+	}
+
+	.project-icon:focus-visible {
+		outline: 2px solid var(--color-accent);
+		outline-offset: 3px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.project-icon {
+			transition: none;
+		}
+	}
+</style>
