@@ -1,7 +1,7 @@
 ---
 title: "Your Hands as a Mouse: A Pose Pointer for the Browser"
 description: "A short, honest look at turning a webcam into game input with MediaPipe Pose Landmarker, and the small rules that make a shaky guess feel like a calm pointer."
-publishDate: "2026-11-20"
+publishDate: "2026-12-19"
 tags: ["mediapipe", "computer-vision", "typescript", "gamedev", "building"]
 draft: false
 pinned: false
